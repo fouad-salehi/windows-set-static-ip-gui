@@ -1,13 +1,13 @@
 # windows-set-static-ip-gui
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge)
-![Language](https://img.shields.io/badge/language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GUI](https://img.shields.io/badge/gui-PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Tool](https://img.shields.io/badge/tool-netsh-F97316?style=for-the-badge)
-![Protocol](https://img.shields.io/badge/protocol-IPv4-22C55E?style=for-the-badge)
-![Mode](https://img.shields.io/badge/mode-Static%20%26%20DHCP-EF4444?style=for-the-badge)
-![Runs In](https://img.shields.io/badge/runs%20in-GUI-8B5CF6?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Windows-0078D6.svg?style=flat)
+![Language](https://img.shields.io/badge/language-Python-3776AB.svg?style=flat&logo=python&logoColor=white)
+![GUI](https://img.shields.io/badge/gui-PyQt6-41CD52.svg?style=flat&logo=qt&logoColor=white)
+![Tool](https://img.shields.io/badge/tool-netsh-F97316.svg?style=flat)
+![Protocol](https://img.shields.io/badge/protocol-IPv4-22C55E.svg?style=flat)
+![Mode](https://img.shields.io/badge/mode-Static%20%26%20DHCP-EF4444.svg?style=flat)
+![Runs In](https://img.shields.io/badge/runs%20in-GUI-8B5CF6.svg?style=flat)
+![License](https://img.shields.io/badge/license-MIT-22C55E.svg)
 
 ## About
 
